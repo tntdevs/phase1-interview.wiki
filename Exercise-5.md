@@ -1,6 +1,6 @@
 [Source URL](https://www.dell.com/en-us/member/shop)
 
-Using javascript or jQuery dynamically store the first word of each category h5 (highlighted below)… 
+Using Javascript or jQuery dynamically store the first word of each category h5 (highlighted below)… 
 
 ![Exercise 5 picture](https://github.com/tntdevs/phase1-interview/blob/main/ex5_1.jpg).
 
