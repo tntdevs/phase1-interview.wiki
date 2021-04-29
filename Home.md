@@ -2,7 +2,7 @@
 
 Congratulations on coming this far, now it's time for a technical evaluation.
 
-Through this assessment, we will be evaluating your ability to manipulate the DOM and some basic knowledge about web development.
+Through this assessment, we will be evaluating your ability to manipulate the DOM, HTML, CSS, Javascript and jQuery and some basic knowledge about web development.
 
 * [General Exercises](https://github.com/tntdevs/phase1-interview/wiki/General-Exercises)
 
