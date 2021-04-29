@@ -6,7 +6,7 @@ Through this assessment, we will be evaluating your ability to manipulate the DO
 
 * [General Exercises](https://github.com/tntdevs/phase1-interview/wiki/General-Exercises)
 
-The DOM manipulation assessment consists of three exercises and for each of them, we will provide a URL that will serve as the basis for you to perform code manipulations.
+The assessment consists of five exercises and for each of them, we will provide a URL that will serve as the basis for you to perform code manipulations.
 
 * [Exercise 1](https://github.com/tntdevs/phase1-interview/wiki/Exercise-1)
 * [Exercise 2](https://github.com/tntdevs/phase1-interview/wiki/Exercise-2)
